@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Destinations | Uttarakhand Travels</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"/>
+
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #f8f9fa;
+      scroll-behavior: smooth;
+    }
+
+    /* Navbar */
+    .navbar {
+      background-color: rgba(0, 0, 0, 0.85) !important;
+    }
+    .navbar-nav .nav-link {
+      color: #ddd !important;
+      margin-right: 15px;
+      transition: color 0.3s;
+    }
+    .navbar-nav .nav-link:hover,
+    .navbar-nav .nav-link.active {
+      color: #ffc107 !important;
+    }
+
+    /* Header */
+    .page-header {
+      background: url('destination.jpg') center/cover no-repeat;
+      height: 80vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-align: center;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.7);
+    }
+    .page-header h1 {
+      font-size: 3rem;
+      font-weight: 700;
+    }
+
+    /* Destination Cards */
+    .destination-card {
+      border: none;
+      border-radius: 10px;
+      overflow: hidden;
+      background: white;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .destination-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+    }
+    .destination-card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+    .destination-card .card-body {
+      padding: 20px;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #111;
+      color: #ccc;
+    }
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-uppercase" href="index.html">Uttarakhand Travels</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNavDropdown">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" href="destination.html">Destinations</a></li>
+          <li class="nav-item"><a class="nav-link" href="package.html">Packages</a></li>
+          <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+        <a href="contact.html" class="btn btn-warning ms-lg-3 fw-semibold">Book Now</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Header -->
+  <section class="page-header">
+    <div>
+      <h1>Top Destinations in Uttarakhand</h1>
+      <p>Explore the most beautiful places to visit in Devbhoomi</p>
+    </div>
+  </section>
+
+  <!-- Destinations -->
+  <section class="container py-5">
+    <div class="text-center mb-5">
+      <h2 class="fw-bold">Popular Travel Destinations</h2>
+      <p>From the spiritual heights of Kedarnath to the serene lakes of Nainital — discover the heart of Uttarakhand.</p>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="destination-card">
+          <img src="Bhimtal-Nainital.jpg" alt="Nainital">
+          <div class="card-body">
+            <h5 class="fw-bold">Nainital</h5>
+            <p>The Lake District of India — known for its tranquil lakes, colonial charm, and panoramic mountain views.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="destination-card">
+          <img src="musoorie hil.jpg" alt="Mussoorie">
+          <div class="card-body">
+            <h5 class="fw-bold">Mussoorie</h5>
+            <p>Popularly known as the Queen of Hills, Mussoorie offers waterfalls, cable cars, and misty mornings.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="destination-card">
+          <img src="kedarnath.jpg" alt="Kedarnath Temple">
+          <div class="card-body">
+            <h5 class="fw-bold">Kedarnath</h5>
+            <p>A revered pilgrimage site nestled in the Himalayas, home to one of the twelve Jyotirlingas of Lord Shiva.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="destination-card">
+          <img src="aboutpage.jpg" alt="Rishikesh">
+          <div class="card-body">
+            <h5 class="fw-bold">Rishikesh</h5>
+            <p>The Yoga Capital of the World — famous for river rafting, yoga ashrams, and Ganga Aarti at Triveni Ghat.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="destination-card">
+          <img src="haridwar.jpg" alt="Haridwar">
+          <div class="card-body">
+            <h5 class="fw-bold">Haridwar</h5>
+            <p>A sacred gateway where the Ganga leaves the Himalayas — experience Ganga Aarti and spiritual peace.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="destination-card">
+          <img src="badhrinath.jpg" alt="Badrinath Temple">
+          <div class="card-body">
+            <h5 class="fw-bold">Badrinath</h5>
+            <p>A sacred Char Dham pilgrimage site dedicated to Lord Vishnu, surrounded by snow-clad mountains.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="destination-card">
+          <img src="auli.webp" alt="Auli">
+          <div class="card-body">
+            <h5 class="fw-bold">Auli</h5>
+            <p>India’s premier skiing destination — offering snow adventures, cable cars, and Himalayan views.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="destination-card">
+          <img src="valley of flower.avif" alt="Valley of Flowers">
+          <div class="card-body">
+            <h5 class="fw-bold">Valley of Flowers</h5>
+            <p>A UNESCO World Heritage Site known for its meadows of endemic alpine flowers and rich biodiversity.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="destination-card">
+          <img src="CORBETT-NATIONAL-PARK.webp" alt="Jim Corbett National Park">
+          <div class="card-body">
+            <h5 class="fw-bold">Jim Corbett National Park</h5>
+            <p>India’s oldest national park, home to Bengal tigers, elephants, and diverse wildlife amidst lush greenery.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="text-center mt-5">
+      <a href="package.html" class="btn btn-primary btn-lg">View Tour Packages <i class="fas fa-arrow-right ms-2"></i></a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="pt-5 pb-3 mt-5">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <h5 class="fw-bold text-uppercase mb-3">Uttarakhand Travels</h5>
+          <p>Explore the beauty of Uttarakhand with curated travel packages and personalized experiences.</p>
+          <div class="mt-3">
+            <a href="#" class="text-light me-3"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="text-light me-3"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="text-light"><i class="bi bi-twitter"></i></a>
+          </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+          <h5 class="fw-bold text-uppercase mb-3">Quick Links</h5>
+          <ul class="list-unstyled">
+            <li><a href="index.html" class="text-light text-decoration-none">Home</a></li>
+            <li><a href="destinations.html" class="text-light text-decoration-none">Destinations</a></li>
+            <li><a href="packages.html" class="text-light text-decoration-none">Packages</a></li>
+            <li><a href="about.html" class="text-light text-decoration-none">About</a></li>
+            <li><a href="contact.html" class="text-light text-decoration-none">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-4 mb-4">
+          <h5 class="fw-bold text-uppercase mb-3">Contact</h5>
+          <p class="mb-1"><i class="bi bi-geo-alt-fill me-2"></i> Dehradun, Uttarakhand, India</p>
+          <p class="mb-1"><i class="bi bi-telephone-fill me-2"></i> +91 8979086560</p>
+          <p class="mb-1"><i class="bi bi-envelope-fill me-2"></i> info@uttarakhandtravels.com</p>
+        </div>
+      </div>
+
+      <hr class="border-light" />
+      <div class="text-center">
+        <p class="mb-0">© 2025 <strong>Uttarakhand Travels</strong>. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
